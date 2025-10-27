@@ -3,19 +3,23 @@
 fully virtualized homelab built using Proxmox VE, OPNsense, Kali Linux, and Ubuntu, designed for hands-on cybersecurity practice, firewall configuration, and network simulation.
 
 ⚙️ Components
-Component	                    Role	                    Network	                                    Description
 
 
-Proxmox VE (Host)	    Virtualization platform	            192.168.1.x	                    Runs all VMs. Two bridges: vmbr0 (WAN) and vmbr1 (LAN).
+Component	   /                 Role	                /    Network	                                 /   Description
 
-OPNsense Firewall VM    Gateway / Firewall / DHCP / DNS	    WAN: 192.168.1.x LAN: 192.168.10.1	Handles routing, NAT, and DNS between internal lab and home network.
 
-Kali Linux VM	        Offensive testing workstation	    192.168.10.10	                For penetration testing and red-team tools.
+Proxmox VE (Host)	   / Virtualization platform	           / 192.168.1.x	                  /  Runs all VMs. Two bridges: vmbr0 (WAN) and vmbr1 (LAN).
 
-Ubuntu VM	            Target / Utility system	             192.168.10.27                    For blue-team testing, hosting, and sysadmin practice.
+OPNsense Firewall VM   / Gateway / Firewall / DHCP / DNS	    /WAN: 192.168.1.x LAN: 192.168.10.1	/Handles routing, NAT, and DNS between internal lab and home network.
+
+Kali Linux VM	        /Offensive testing workstation	    /192.168.10.10	               / For penetration testing and red-team tools.
+
+Ubuntu VM	           / Target / Utility system	             /192.168.10.27                    /For blue-team testing, hosting, and sysadmin practice.
 
 
  Installation Summary
+
+ 
 1. Proxmox Configuration
 
 Installed on Dell OptiPlex 7060 Mini PC.
